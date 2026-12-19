@@ -1,0 +1,9 @@
+torch>=2.3
+transformers>=4.45
+peft>=0.12
+datasets>=2.20
+accelerate>=0.33
+scikit-learn>=1.4
+safetensors>=0.4
+mlflow>=2.14
+pytest>=8

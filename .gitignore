@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+mlflow.db
+mlruns/
+artifacts/smoke/
+artifacts/*.txt
+# keep only the 40K adapter and every results.json; tokenizer files come from the base model
+artifacts/*/tokenizer*
+artifacts/*/chat_template.jinja
+artifacts/*/README.md
+artifacts/lora-qwen2.5-0.5b-ledgar/adapter_*

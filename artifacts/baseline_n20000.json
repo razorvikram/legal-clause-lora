@@ -1,0 +1,10 @@
+{
+  "model": "TF-IDF + LinearSVC",
+  "train_examples": 20000,
+  "test": {
+    "accuracy": 0.8444,
+    "micro_f1": 0.8444,
+    "macro_f1": 0.7735814802444765
+  },
+  "train_seconds": 19.9
+}
